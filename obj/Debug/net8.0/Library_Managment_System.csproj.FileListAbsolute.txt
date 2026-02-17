@@ -1,0 +1,14 @@
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\Library_Managment_System.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\Library_Managment_System.AssemblyInfoInputs.cache
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\Library_Managment_System.AssemblyInfo.cs
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\Library_Managment_System.csproj.CoreCompileInputs.cache
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\bin\Debug\net8.0\Library_Managment_System.exe
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\bin\Debug\net8.0\Library_Managment_System.deps.json
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\bin\Debug\net8.0\Library_Managment_System.runtimeconfig.json
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\bin\Debug\net8.0\Library_Managment_System.dll
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\bin\Debug\net8.0\Library_Managment_System.pdb
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\Library_Managment_System.dll
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\refint\Library_Managment_System.dll
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\Library_Managment_System.pdb
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\Library_Managment_System.genruntimeconfig.cache
+D:\Visual_Studio\Library_Managment_System\Library_Managment_System\obj\Debug\net8.0\ref\Library_Managment_System.dll
